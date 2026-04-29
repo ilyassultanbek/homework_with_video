@@ -1,0 +1,49 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#e6e6e6;
+    display:flex;
+    padding:20px;
+}
+aside{
+    width:230px;
+    height:90vh;
+    background:#2c2c2c;
+    color:white;
+    padding:25px;
+    border-radius:10px;
+}
+aside p{
+    margin:18px 0;
+}
+main{
+    flex:1;
+    background:white;
+    margin-left:20px;
+    padding:25px;
+    border-radius:10px;
+}
+.sozder{
+    color:gray;
+}
+figure{
+    position:relative;
+    margin:20px 0;
+}
+video{
+    width:100%;
+    height: 380px;
+    border-radius:10px;
+}
+.soz{
+    position:absolute;
+    top:80px;
+    left:400px;
+    font-size:40px;
+    text-align:center;
+    color: aliceblue;
+}
+a{
+    text-decoration: none;
+    color: white;
+}

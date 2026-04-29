@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&display=swap');
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card{
+  width: 320px;
+  height: 490px;
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+  box-shadow: 12px 11px 10px rgb(97, 209, 206);
+  position: relative;
+  top: 10px;
+  left: 9px;
+  border: 2px solid black;
+}
+
+img{
+  width: 220px;
+  height: 350px;
+  object-fit: cover;
+  position: relative;
+  top: 10px;
+  left: -1px;
+}
+
+.au{
+  position: relative;
+  top: -2px;
+  left: 1px;
+}
+h4{
+  font-family: "Bad Script", cursive;
+}
